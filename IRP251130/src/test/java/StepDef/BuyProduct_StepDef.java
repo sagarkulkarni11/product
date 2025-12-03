@@ -49,11 +49,12 @@ public class BuyProduct_StepDef {
 		//driver.navigate().refresh();
 		Actions action=new Actions(driver);
 		//action.moveToElement(driver.findElement(By.xpath("//*[@href=\"#Women\"]")));
-		Thread.sleep(2000);
-		action.scrollToElement(driver.findElement(By.xpath("//*[@id=\"accordian\"]/div[3]/div[1]/h4/a")));
+		//Thread.sleep(2000);
+		//action.scrollToElement(driver.findElement(By.xpath("//*[@id=\"accordian\"]/div[3]/div[1]/h4/a"))).perform();
 		
-		driver.navigate().refresh();
+	//	driver.navigate().refresh();
 		product.SeachProduct("Winter Top");
+		action.scrollToElement(driver.findElement(By.xpath("//*[@id=\"accordian\"]/div[3]/div[1]/h4/a"))).perform();
 		product.clickSubmit();
 		
 

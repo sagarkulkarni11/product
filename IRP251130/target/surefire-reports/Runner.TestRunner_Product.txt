@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: Runner.TestRunner_Product
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.44 s -- in Runner.TestRunner_Product
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.25 s -- in Runner.TestRunner_Product
